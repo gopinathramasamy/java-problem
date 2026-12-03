@@ -17,9 +17,6 @@ class Solution {
         int ans2=Integer.parseInt(b);
         int ans3=Integer.parseInt(c);
         ans=ans1+ans2;
-        if(ans==ans3){
-            return true;
-        }
-        return false;  
+        return ans==ans3; 
     }
 }
